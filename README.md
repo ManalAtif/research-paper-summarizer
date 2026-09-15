@@ -2,6 +2,8 @@
 
 An AI-powered web application that automatically summarizes research papers using Google's Gemini API. Upload your research papers in PDF, DOCX, or TXT format and get intelligent summaries in multiple formats.
 
+# https://research-paper-summarizer-rose.vercel.app/
+
 ## Features
 
 ✨ **Multiple Summarization Formats:**
